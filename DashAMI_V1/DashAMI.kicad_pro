@@ -516,7 +516,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Dashcompleto.kicad_pro",
+    "filename": "DashAMI.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -556,7 +556,7 @@
       "plot": "gerber/",
       "pos_files": "./",
       "specctra_dsn": "",
-      "step": "Dashcompleto.stl",
+      "step": "DashAMI.stl",
       "svg": "",
       "vrml": ""
     },
@@ -827,8 +827,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Dashcompleto.kicad_sch",
-        "name": "Dashcompleto",
+        "filename": "DashAMI.kicad_sch",
+        "name": "DashAMI",
         "uuid": "17a36f53-fdc6-42b1-aa7d-fb0ee9bdb753"
       }
     ],
@@ -838,7 +838,7 @@
   "sheets": [
     [
       "17a36f53-fdc6-42b1-aa7d-fb0ee9bdb753",
-      "Dashcompleto"
+      "DashAMI"
     ]
   ],
   "text_variables": {},
