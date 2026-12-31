@@ -1,7 +1,7 @@
 {
   "board": {
-    "active_layer": 17,
-    "active_layer_preset": "All Layers",
+    "active_layer": 0,
+    "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [],
     "hidden_nets": [],
@@ -21,7 +21,7 @@
       "footprints": true,
       "graphics": true,
       "keepouts": true,
-      "lockedItems": false,
+      "lockedItems": true,
       "otherItems": true,
       "pads": true,
       "text": true,
@@ -93,18 +93,18 @@
       11
     ],
     "col_widths": [
-      95,
+      85,
       110,
-      119,
+      109,
       125,
       118,
       131,
       131,
       132,
-      58,
-      58,
-      66,
-      66
+      42,
+      44,
+      55,
+      55
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
