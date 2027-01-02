@@ -16815,10 +16815,6 @@
 		(uuid "07d25a35-35b4-41af-ae0a-bf20ca030b32")
 	)
 	(no_connect
-		(at 262.89 224.79)
-		(uuid "084012c9-ec1f-4d63-a1cd-320733c3357b")
-	)
-	(no_connect
 		(at 374.65 55.88)
 		(uuid "0ac9c5c0-e479-4194-8c07-dcf5855385c2")
 	)
@@ -18849,16 +18845,6 @@
 			(type default)
 		)
 		(uuid "4ca59380-bf5f-4947-8c7f-a8c4a124f996")
-	)
-	(wire
-		(pts
-			(xy 335.28 161.29) (xy 335.28 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cbc0a4d-6a7f-4e3b-ab54-8d39c931cd41")
 	)
 	(wire
 		(pts
@@ -21982,16 +21968,6 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 161.29) (xy 335.28 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ceb0d04c-00e3-4c9a-9eae-262b5649dbcb")
-	)
-	(wire
-		(pts
 			(xy 41.91 101.6) (xy 81.28 101.6)
 		)
 		(stroke
@@ -24821,25 +24797,80 @@
 			)
 		)
 	)
-	(global_label "IMD_LED-"
-		(shape input)
+	(symbol
+		(lib_id "power:GND")
 		(at 721.36 62.23 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3ec636c7-ae0c-43c5-9bb8-6ee9d5b16c8b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 549.91 -15.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c87c363-e2f9-4fd8-90f4-2f9153b22eed")
+		(property "Reference" "#PWR0991"
+			(at 312.42 379.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "GND"
+			(at 312.42 377.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 312.42 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 312.42 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 312.42 373.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9aa22e91-1c68-4eda-989f-c3306298eb21")
+		)
+		(instances
+			(project "DashAMI"
+				(path "/17a36f53-fdc6-42b1-aa7d-fb0ee9bdb753"
+					(reference "#PWR0991")
+					(unit 1)
 				)
 			)
 		)
@@ -28729,6 +28760,29 @@
 			)
 		)
 	)
+	(global_label "LED-"
+		(shape input)
+		(at 335.28 163.83 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c63df8d7-fb6e-4927-8923-f6c8a699b3f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 328.93 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "FMC_A8"
 		(shape input)
 		(at 321.31 107.95 0)
@@ -29782,6 +29836,29 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "LED-"
+		(shape output)
+		(at 523.24 53.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f774ee08-fea6-4bdd-83b2-22b5c2270117")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 529.59 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 	)
@@ -34000,6 +34077,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Zener")
+		(at 523.24 49.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "31ccd222-c3c8-476c-a96a-cea7b519ae08")
+		(property "Reference" "D12"
+			(at 526 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BZT52C24S"
+			(at 526 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 610.87 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 610.87 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 610.87 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C571394"
+			(at 610.87 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02056875-f42c-477c-b550-cf7a26c49e5e")
+		)
+		(pin "2"
+			(uuid "e15107ab-2ab8-4492-8812-07c25d3ba684")
+		)
+		(instances
+			(project "DashAMI"
+				(path "/17a36f53-fdc6-42b1-aa7d-fb0ee9bdb753"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 386.08 107.95 0)
 		(unit 1)
@@ -37325,80 +37494,25 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+24V")
-		(at 721.36 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
+	(global_label "IMD_LED-"
+		(shape input)
+		(at 721.36 33.02 90)
 		(fields_autoplaced yes)
-		(uuid "60a7350a-5989-43cf-9859-9963ad7d2189")
-		(property "Reference" "#PWR011"
-			(at 721.36 36.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ec636c7-ae0c-43c5-9bb8-6ee9d5b16c8b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 549.91 -15.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+24V"
-			(at 721.36 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 721.36 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 721.36 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 721.36 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b8bb67f2-e97a-4b21-b9a6-a891667d6de3")
-		)
-		(instances
-			(project "DashAMI"
-				(path "/17a36f53-fdc6-42b1-aa7d-fb0ee9bdb753"
-					(reference "#PWR011")
-					(unit 1)
 				)
 			)
 		)
@@ -39576,6 +39690,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C37208"
+			(at 358.14 300.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6334914d-e729-46d1-8230-2a2af7bf1e44")
 		)
@@ -39794,7 +39919,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Schottky")
-		(at 782.32 88.9 90)
+		(at 782.32 88.9 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -39804,7 +39929,7 @@
 		(dnp no)
 		(uuid "7c2018cf-f00d-43ae-8d9a-f6a7dcfc57a1")
 		(property "Reference" "D6"
-			(at 779.78 90.17 90)
+			(at 784.86 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39815,7 +39940,7 @@
 			)
 		)
 		(property "Value" "SS34"
-			(at 779.78 87.63 90)
+			(at 784.86 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -40048,96 +40173,6 @@
 			(project "DashAMI"
 				(path "/17a36f53-fdc6-42b1-aa7d-fb0ee9bdb753"
 					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 523.24 49.53 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "820be870-51f4-451f-a2df-fb55301ee3ef")
-		(property "Reference" "R37"
-			(at 528.4978 49.53 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "68K"
-			(at 526.1864 49.53 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 525.018 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 523.24 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 523.24 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C23231"
-			(at 523.24 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a680d391-fbcd-44b9-b361-15412ed9f6cf")
-		)
-		(pin "2"
-			(uuid "49a9c24b-7d23-4265-b27b-e632e4c6b01f")
-		)
-		(instances
-			(project "DashAMI"
-				(path "/17a36f53-fdc6-42b1-aa7d-fb0ee9bdb753"
-					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -44117,7 +44152,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3720447"
+		(property "LCSC" "C78419"
 			(at 312.42 369.57 0)
 			(hide yes)
 			(show_name no)
@@ -47560,7 +47595,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "68K"
+		(property "Value" "47K"
 			(at 710.438 55.753 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47604,7 +47639,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C137239"
+		(property "LCSC" "C25833"
 			(at 708.66 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -47873,83 +47908,6 @@
 			(project "DashAMI"
 				(path "/17a36f53-fdc6-42b1-aa7d-fb0ee9bdb753"
 					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 330.2 161.29 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dcccdd15-a581-4c1f-8797-92bdb0b105f8")
-		(property "Reference" "#PWR055"
-			(at 330.2 167.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 328.93 160.782 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 330.2 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 330.2 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 330.2 161.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "921c0dba-fdba-4706-9e45-e841183b1bf2")
-		)
-		(instances
-			(project "DashAMI"
-				(path "/17a36f53-fdc6-42b1-aa7d-fb0ee9bdb753"
-					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -48764,7 +48722,7 @@
 				)
 			)
 		)
-		(property "Value" "2k2"
+		(property "Value" "10R"
 			(at 526.1864 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48807,7 +48765,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
+		(property "LCSC" "C22859"
 			(at 523.24 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -50116,7 +50074,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "0R"
 			(at 638.048 40.513 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50160,7 +50118,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4410"
+		(property "LCSC" "C17888"
 			(at 636.27 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -50941,6 +50899,94 @@
 			(project "DashAMI"
 				(path "/17a36f53-fdc6-42b1-aa7d-fb0ee9bdb753"
 					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 262.89 224.79) (xy 270.51 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "018324b3-8c67-49fa-8ae1-6081f032fea3")
+	)
+	(symbol
+		(lib_id "power:+24V")
+		(at 270.51 224.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7dc3fe45-09ed-4d52-840c-6270704dd330")
+		(property "Reference" "#PWR0992"
+			(at 721.36 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+24V"
+			(at 721.36 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 721.36 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 721.36 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+24V\""
+			(at 721.36 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f526c87-5e5c-4330-b067-b489aefdbe8b")
+		)
+		(instances
+			(project "DashAMI"
+				(path "/17a36f53-fdc6-42b1-aa7d-fb0ee9bdb753"
+					(reference "#PWR0992")
 					(unit 1)
 				)
 			)
